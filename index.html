@@ -5,101 +5,110 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechStore - Интернет-магазин</title>
+    <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
     <header class="top-header">
-        <div class="header-wrapper">
-            <a href="#" class="brand-logo">TechStore</a>
+        <div class="top-header__wrapper">
+            <a href="#" class="top-header__logo">TechStore</a>
             <nav class="main-menu">
-                <ul class="menu-list">
-                    <li><a href="#" class="menu-item-link current-page">Главная</a></li>
-                    <li><a href="#" class="menu-item-link">Каталог</a></li>
-                    <li><a href="#" class="menu-item-link">О нас</a></li>
-                    <li><a href="#" class="menu-item-link">Контакты</a></li>
+                <ul class="main-menu__list">
+                    <li class="main-menu__item">
+                        <a href="#" class="main-menu__link main-menu__link--current">Главная</a>
+                    </li>
+                    <li class="main-menu__item">
+                        <a href="#" class="main-menu__link">Каталог</a>
+                    </li>
+                    <li class="main-menu__item">
+                        <a href="#" class="main-menu__link">О нас</a>
+                    </li>
+                    <li class="main-menu__item">
+                        <a href="#" class="main-menu__link">Контакты</a>
+                    </li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <section class="main-banner">
-        <div class="banner-text">
-            <h1 class="main-title">Лучшая электроника</h1>
-            <p class="subtitle">Откройте для себя новейшие технологии и гаджеты по выгодным ценам</p>
-            <a href="#products" class="action-btn">Смотреть каталог</a>
+        <div class="main-banner__text">
+            <h1 class="main-banner__title">Лучшая электроника</h1>
+            <p class="main-banner__subtitle">Откройте для себя новейшие технологии и гаджеты по выгодным ценам</p>
+            <a href="#products" class="main-banner__action-btn">Смотреть каталог</a>
         </div>
     </section>
 
     <section class="catalog-section" id="products">
-        <div class="page-container">
-            <h2 class="section-heading">Популярные товары</h2>
-            <div class="items-grid">
+        <div class="catalog-section__container">
+            <h2 class="catalog-section__heading">Популярные товары</h2>
+            <div class="catalog-section__grid">
 
-                <div class="catalog-card special-item">
-                    <div class="promo-label">ХИТ</div>
-                    <div class="item-photo">Изображение товара</div>
-                    <div class="card-details">
-                        <h3 class="item-title">iPhone 15 Pro</h3>
-                        <p class="item-text">Новейший смартфон Apple с инновационными функциями</p>
-                        <div class="cost sale-price">
+                <div class="catalog-card catalog-card--special">
+                    <div class="catalog-card__promo-label">ХИТ</div>
+                    <div class="catalog-card__photo">Изображение товара</div>
+                    <div class="catalog-card__details">
+                        <h3 class="catalog-card__title">iPhone 15 Pro</h3>
+                        <p class="catalog-card__text">Новейший смартфон Apple с инновационными функциями</p>
+                        <div class="catalog-card__cost catalog-card__cost--sale">
                             89 990 ₽
-                            <span class="crossed-price">99 990 ₽</span>
+                            <span class="catalog-card__crossed-price">99 990 ₽</span>
                         </div>
-                        <button class="purchase-btn">Купить</button>
+                        <button class="catalog-card__purchase-btn">Купить</button>
                     </div>
                 </div>
 
                 <div class="catalog-card">
-                    <div class="item-photo">Изображение товара</div>
-                    <div class="card-details">
-                        <h3 class="item-title">MacBook Air M3</h3>
-                        <p class="item-text">Ультратонкий ноутбук для работы и развлечений</p>
-                        <div class="cost">129 990 ₽</div>
-                        <button class="purchase-btn">Купить</button>
+                    <div class="catalog-card__photo">Изображение товара</div>
+                    <div class="catalog-card__details">
+                        <h3 class="catalog-card__title">MacBook Air M3</h3>
+                        <p class="catalog-card__text">Ультратонкий ноутбук для работы и развлечений</p>
+                        <div class="catalog-card__cost">129 990 ₽</div>
+                        <button class="catalog-card__purchase-btn">Купить</button>
                     </div>
                 </div>
 
                 <div class="catalog-card">
-                    <div class="item-photo">Изображение товара</div>
-                    <div class="card-details">
-                        <h3 class="item-title">AirPods Pro</h3>
-                        <p class="item-text">Беспроводные наушники с активным шумоподавлением</p>
-                        <div class="cost">24 990 ₽</div>
-                        <button class="purchase-btn">Купить</button>
+                    <div class="catalog-card__photo">Изображение товара</div>
+                    <div class="catalog-card__details">
+                        <h3 class="catalog-card__title">AirPods Pro</h3>
+                        <p class="catalog-card__text">Беспроводные наушники с активным шумоподавлением</p>
+                        <div class="catalog-card__cost">24 990 ₽</div>
+                        <button class="catalog-card__purchase-btn">Купить</button>
                     </div>
                 </div>
 
                 <div class="catalog-card">
-                    <div class="item-photo">Изображение товара</div>
-                    <div class="card-details">
-                        <h3 class="item-title">iPad Air</h3>
-                        <p class="item-text">Мощный планшет для творчества и работы</p>
-                        <div class="cost sale-price">
+                    <div class="catalog-card__photo">Изображение товара</div>
+                    <div class="catalog-card__details">
+                        <h3 class="catalog-card__title">iPad Air</h3>
+                        <p class="catalog-card__text">Мощный планшет для творчества и работы</p>
+                        <div class="catalog-card__cost catalog-card__cost--sale">
                             54 990 ₽
-                            <span class="crossed-price">64 990 ₽</span>
+                            <span class="catalog-card__crossed-price">64 990 ₽</span>
                         </div>
-                        <button class="purchase-btn">Купить</button>
+                        <button class="catalog-card__purchase-btn">Купить</button>
                     </div>
                 </div>
 
                 <div class="catalog-card">
-                    <div class="item-photo">Изображение товара</div>
-                    <div class="card-details">
-                        <h3 class="item-title">Apple Watch Series 9</h3>
-                        <p class="item-text">Умные часы с множеством функций для здоровья</p>
-                        <div class="cost">39 990 ₽</div>
-                        <button class="purchase-btn">Купить</button>
+                    <div class="catalog-card__photo">Изображение товара</div>
+                    <div class="catalog-card__details">
+                        <h3 class="catalog-card__title">Apple Watch Series 9</h3>
+                        <p class="catalog-card__text">Умные часы с множеством функций для здоровья</p>
+                        <div class="catalog-card__cost">39 990 ₽</div>
+                        <button class="catalog-card__purchase-btn">Купить</button>
                     </div>
                 </div>
 
-                <div class="catalog-card special-item">
-                    <div class="promo-label">НОВИНКА</div>
-                    <div class="item-photo">Изображение товара</div>
-                    <div class="card-details">
-                        <h3 class="item-title">Vision Pro</h3>
-                        <p class="item-text">Революционная гарнитура смешанной реальности</p>
-                        <div class="cost">299 990 ₽</div>
-                        <button class="purchase-btn">Купить</button>
+                <div class="catalog-card catalog-card--special">
+                    <div class="catalog-card__promo-label">НОВИНКА</div>
+                    <div class="catalog-card__photo">Изображение товара</div>
+                    <div class="catalog-card__details">
+                        <h3 class="catalog-card__title">Vision Pro</h3>
+                        <p class="catalog-card__text">Революционная гарнитура смешанной реальности</p>
+                        <div class="catalog-card__cost">299 990 ₽</div>
+                        <button class="catalog-card__purchase-btn">Купить</button>
                     </div>
                 </div>
 
@@ -108,18 +117,19 @@
     </section>
 
     <footer class="page-footer">
-        <div class="footer-wrapper">
-            <div class="bottom-links">
-                <a href="#" class="footer-nav-link">Доставка</a>
-                <a href="#" class="footer-nav-link">Возврат</a>
-                <a href="#" class="footer-nav-link">Гарантия</a>
-                <a href="#" class="footer-nav-link">Поддержка</a>
+        <div class="page-footer__wrapper">
+            <div class="page-footer__links">
+                <a href="#" class="page-footer__link">Доставка</a>
+                <a href="#" class="page-footer__link">Возврат</a>
+                <a href="#" class="page-footer__link">Гарантия</a>
+                <a href="#" class="page-footer__link">Поддержка</a>
             </div>
-            <div class="legal-text">
+            <div class="page-footer__legal-text">
                 © 2025 TechStore. Все права защищены.
             </div>
         </div>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
